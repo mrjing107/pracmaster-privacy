@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PracMaster · 练琴家 隐私政策 / Privacy Policy</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * { margin:0; padding:0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             line-height: 1.7;
@@ -89,7 +89,7 @@
         <h1>PracMaster · 练琴家 隐私政策</h1>
         <p class="subtitle">Privacy Policy</p>
 
-        <p><strong>最后更新 / Last Updated：</strong>2026年5月30日</p>
+        <p><strong>最后更新 / Last Updated：</strong>2026年7月2日</p>
         <p><strong>App：</strong>PracMaster / 练琴家</p>
 
         <p>感谢您使用 PracMaster 练琴家（以下简称「PracMaster」或「我们」）。我们非常重视您的个人信息和隐私保护。本隐私政策旨在向您说明我们如何收集、使用、存储和保护您的信息。</p>
@@ -101,8 +101,8 @@
 
         <h3>摄像头访问 / Camera Access</h3>
         <p>PracMaster 需要访问您的设备<span class="highlight">前置摄像头</span>，用于「回课录像」功能——在曲目练习结束后自动录制您的演奏视频，供您回听自查。</p>
-        <p><strong>我们不会将任何录像上传到服务器。</strong>所有视频仅存储在 PracMaster App 的沙盒目录（App 内部存储）中，您可通过 App 内「回课记录」查看，或通过 macOS 文件共享（Finder → 访达 → 文件共享）导出。</p>
-        <p><em>PracMaster accesses your device's front camera for the "Recap Recording" feature. <strong>We never upload any recordings to servers.</strong> All videos are stored in the PracMaster app's sandbox directory (internal app storage). You can view them in the app's "Recap" section or export via File Sharing on macOS (Finder → File Sharing).</em></p>
+        <p><strong>我们不会将任何录像上传到服务器。</strong>所有视频仅存储在 PracMaster App 的沙盒目录（App 内部存储）中，您可通过 App 内「回课记录」查看，或通过分享按钮将视频保存到相册。</p>
+        <p><em>PracMaster accesses your device's front camera for the "Recap Recording" feature. <strong>We never upload any recordings to servers.</strong> All videos are stored in the PracMaster app's sandbox directory (internal app storage). You can view them in the app's "Recap" section, or use the share button to save to Photos.</em></p>
 
         <h3>麦克风访问 / Microphone Access</h3>
         <p>PracMaster 需要访问您的<span class="highlight">麦克风</span>，用于：</p>
@@ -116,6 +116,11 @@
         <h3>语音合成（TTS）/ Text-to-Speech</h3>
         <p>PracMaster 使用 Apple 原生的 <span class="highlight">Speech Framework</span> 进行语音播报（如「热身开始」「练习结束」等提示）。该功能完全在设备本地运行，不涉及网络传输。</p>
         <p><em>PracMaster uses Apple's native Speech Framework for voice announcements. This runs entirely on-device with no network transmission.</em></p>
+
+        <h3>练琴计划文件（.pracplan）/ Practice Plan Files</h3>
+        <p>PracMaster 支持将练琴配置导出为 <span class="highlight">.pracplan</span> 文件（ZIP 格式），包含练习时长、阶段名称、交替设置等配置信息。<strong>不包含任何个人数据、录像或音频文件。</strong></p>
+        <p>导出操作由用户主动触发，文件保存到用户指定的位置（通过系统分享账单）。导入的 .pracplan 文件存储在 App 沙盒内，不会上传到任何服务器。</p>
+        <p><em>PracMaster supports exporting practice configurations as .pracplan files (ZIP format), containing only practice durations, phase names, and alternation settings. <strong>No personal data, recordings, or audio files are included.</strong> Export is user-initiated and saved to a user-specified location via the system share sheet. Imported .pracplan files are stored in the app sandbox and never uploaded.</em></p>
 
         <h3>我们不收集什么 / What We Do NOT Collect</h3>
         <ul>
@@ -134,18 +139,20 @@
             <li>播放参考音频，辅助听练交替练习</li>
             <li>语音播报练习阶段提示</li>
             <li>存储您的练习设置（如热身时长、曲目配置）</li>
+            <li>导出/导入练琴计划配置（.pracplan 文件）</li>
         </ul>
-        <p><em>The information we collect is used solely for: recording recap videos, playing reference audio, voice announcements, and storing your practice settings.</em></p>
+        <p><em>The information we collect is used solely for: recording recap videos, playing reference audio, voice announcements, storing your practice settings, and exporting/importing practice plan configurations (.pracplan files).</em></p>
 
         <h2>三、信息存储 / 3. Data Storage</h2>
         <ul>
-            <li><strong>回课视频：</strong>存储在 PracMaster App 沙盒目录（App 内部存储）中，不写入系统相册</li>
+            <li><strong>回课视频：</strong>存储在 PracMaster App 沙盒目录（App 内部存储）中，不自动写入系统相册</li>
             <li><strong>练习设置：</strong>存储在 iOS UserDefaults（本地，不上传）</li>
             <li><strong>参考音频：</strong>由您自行导入，存储在 App 沙盒内（本地）</li>
+            <li><strong>练琴计划（.pracplan）：</strong>导出文件由用户选择保存位置；导入文件存储在 App 沙盒内</li>
             <li><strong>我们不会将您的任何个人信息发送到外部服务器</strong></li>
-            <li>您可通过 App 内「回课记录」查看视频，或通过 macOS 文件共享（Finder → 访达 → 文件共享）导出或删除</li>
+            <li>您可通过 App 内「回课记录」查看视频，或使用分享按钮导出</li>
         </ul>
-        <p><em>Recap videos are stored in the PracMaster app's sandbox directory (internal app storage), not in the system Photos library. Settings are stored in iOS UserDefaults (local only). We never send any personal information to external servers.</em></p>
+        <p><em>Recap videos are stored in the PracMaster app's sandbox directory (internal app storage), not automatically saved to Photos. Settings are stored in iOS UserDefaults (local only). We never send any personal information to external servers.</em></p>
 
         <h2>四、信息共享 / 4. Information Sharing</h2>
         <p><strong>我们不会与任何第三方共享、出售或出租您的个人信息。</strong></p>
@@ -158,12 +165,12 @@
         <h2>六、您的权利 / 6. Your Rights</h2>
         <p>您对您的数据拥有完全控制权：</p>
         <ul>
-            <li><strong>删除视频：</strong>在 App 内「回课记录」中删除，或通过 macOS 文件共享（Finder → 访达 → 文件共享）导出后删除</li>
+            <li><strong>删除视频：</strong>在 App 内「回课记录」中删除，或通过分享按钮导出后删除</li>
             <li><strong>重置设置：</strong>App 设置页面 → 恢复默认设置</li>
             <li><strong>撤销权限：</strong>iOS 设置 → 练琴家 → 关闭摄像头/麦克风权限</li>
             <li><strong>查看数据：</strong>所有数据均在 App 内可见</li>
         </ul>
-        <p><em>You have full control over your data: delete videos from the app's Recap section or via File Sharing on macOS, reset settings in-app, revoke permissions in iOS Settings.</em></p>
+        <p><em>You have full control over your data: delete videos from the app's Recap section or via the share button, reset settings in-app, revoke permissions in iOS Settings.</em></p>
 
         <h2>七、儿童隐私 / 7. Children's Privacy</h2>
         <p>PracMaster 不面向13岁以下的儿童，也不收集儿童的个人信息。</p>
